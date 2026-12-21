@@ -1,5 +1,9 @@
 # Dusk Valley Run — flight game prototype
 
+[![make.fun competition](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/976497555/dusk-valley-run/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/976497555/dusk-valley-run/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+
 A complete, self-contained browser flight game: chase view over a dusk valley,
 a detailed rear-view aircraft, glowing instruments, and a 10-ring air race.
 **One HTML file, no network requests, no assets, no dependencies** — it plays
